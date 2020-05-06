@@ -7,8 +7,5 @@
 <li> Depth</li>
 </ul>
 
-#Deference
-#Depth
-
 <p><b>Color Palette</b></p>
 <i>TODO:  image of color palette(s)</i>
