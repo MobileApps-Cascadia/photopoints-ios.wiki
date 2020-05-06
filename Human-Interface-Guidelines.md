@@ -1,9 +1,9 @@
 **PhotoPoints for iOS** follows Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/).
 
 <p><b>iOS Design Themes</b></p>
-- Clarity
-- Deference
-- Depth
+#Clarity
+#Deference
+#Depth
 
 <p><b>Color Palette</b></p>
 <i>TODO:  image of color palette(s)</i>
