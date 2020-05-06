@@ -2,9 +2,9 @@
 
 <p><b>iOS Design Themes</b></p>
 <ul>
-<li> - Clarity</li>
-<li> - Deference</li>
-<li> - Depth</li>
+<li> Clarity</li>
+<li> Deference</li>
+<li> Depth</li>
 </ul>
 
 #Deference
