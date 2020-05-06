@@ -1,4 +1,4 @@
-**PhotoPoints for iOS** follows Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/).
+**PhotoPoints for iOS** follows Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/)
 
 <p><b>iOS Design Themes</b></p>
 <ul>
