@@ -6,12 +6,12 @@ Images associated with PointItem objects are used throughout the application wit
 * Detail: width equal to that of the device; image cropped to safe area height / 2. Used in the detail view.
 * Collection: width approximately equal to half of the device's; equal height. Used in the collection view.
 * Thumbnail: width approximately equal to one fifth of the device's; equal height. Used in the detail view.
-<table>
+<table style="width:100%">
 <tr>
-<th>Raw</th>
-<th>Detail</th>
+<th>    Raw   </th>
+<th>  Detail  </th>
 <th>Collection</th>
-<th>Thumbnail</th>
+<th>Thumbnail </th>
 </tr>
 <tr>
 <td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_default.png"></td>
