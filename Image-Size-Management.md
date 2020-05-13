@@ -8,16 +8,16 @@ Images associated with PointItem objects are used throughout the application wit
 * Thumbnail: width approximately equal to one fifth of the device's; equal height. Used in the detail view.
 <table style="width:100%">
 <tr>
-<th>    Raw   </th>
-<th>  Detail  </th>
+<th>Raw</th>
+<th>Detail</th>
 <th>Collection</th>
-<th>Thumbnail </th>
+<th>Thumbnail</th>
 </tr>
 <tr>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_default.png" width="200"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_detail.png" width="200"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_collection.png" width="200"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_thumbnail.png" width="200"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_default.png" width="175"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_detail.png" width="175"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_collection.png" width="175"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_thumbnail.png" width="175"></td>
 </tr>
 </table>
 
