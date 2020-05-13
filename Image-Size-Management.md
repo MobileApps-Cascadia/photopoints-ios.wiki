@@ -2,7 +2,7 @@ For prototyping, we are not concerned with resizing images, as it doesn't appear
 
 Images associated with PointItem objects are used throughout the application with several distinct sizes:
 
-* Default: full raw size from server. Used when pinching and zooming to see the full detail of an image.
+* Raw: full raw size from server. Used when pinching and zooming to see the full detail of an image.
 * Detail: width equal to that of the device; image cropped to safe area height / 2. Used in the detail view.
 * Collection: width approximately equal to half of the device's; equal height. Used in the collection view
 * Thumbnail: width approximately equal to one fifth of the device's; equal height. Used in the detail view.
