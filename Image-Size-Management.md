@@ -14,10 +14,10 @@ Images associated with PointItem objects are used throughout the application wit
 <th>Thumbnail</th>
 </tr>
 <tr>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_default.png" width="175"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_detail.png" width="175"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_collection.png" width="175"></td>
-<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_thumbnail.png" width="175"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_default.png" width="150"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_detail.png" width="150"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_collection.png" width="150"></td>
+<td><img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/imgtype_thumbnail.png" width="150"></td>
 </tr>
 </table>
 
