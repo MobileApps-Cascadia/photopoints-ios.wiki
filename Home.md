@@ -18,6 +18,6 @@ Sections and functionality of the app are organized as follows:
 
 **Capture**
 
-- QR-code scanner enabling specimen identification from on-site placards, with options to learn more or submit photo on recognization
+- QR-code scanner enabling specimen identification via on-site placards, with options to learn more or submit photo on recognization
 - Camera for photographing specimens and submitting to organization's scientific record
 
