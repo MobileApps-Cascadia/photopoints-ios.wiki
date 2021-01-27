@@ -6,5 +6,3 @@
 - Matt takes a picture of a nearby plant to help catalogue it for the database.
 - Darius uploads a previously taken picture of a plant he found interesting.
 - Ling uploads a photo to a citizen science project and sees a photo history made of select images of the same plant taken by her.
-
-<hr/>
