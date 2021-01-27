@@ -1,5 +1,3 @@
-<h3>User Stories</h3>
-
 - Graciela takes a picture and uploads it to Friends of North Creek Forest’s database so they can keep a record of phenology.
 - Beau uses the Photo Points glossary to learn more about a certain type of flora.
 - Jesse takes a picture of a nearby creek to help monitor the water levels and bank erosion.
