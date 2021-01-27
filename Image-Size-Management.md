@@ -1,4 +1,4 @@
-## Image Size Classes
+## Size Classes
 
 For prototyping, we are not concerned with resizing images, as it doesn't appear to pose a risk to the app functioning adequately. Below is our planned approach for production.
 
