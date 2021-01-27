@@ -2,12 +2,12 @@
 
 For prototyping, we are not concerned with resizing images, as it doesn't appear to pose a risk to the app functioning adequately. Below is our planned approach for production.
 
-Images associated with PointItem objects are used throughout the application with several distinct sizes:
+Images associated with Item objects are used throughout the application with several distinct sizes:
 
-* Full: full size from server. Used when pinching and zooming to see the full detail of an image.
-* Detail: width equal to that of the device; image cropped to safe area height / 2. Used in the detail view.
-* Collection: width approximately equal to half of the device's; equal height. Used in the collection view.
-* Thumbnail: width approximately equal to one fifth of the device's; equal height. Used in the detail view.
+* Full: full size from server. Used when pinching and zooming to see the full detail of user photos.
+* Detail: width equal to that of the device minus padding. Used in the detail view to display Item images.
+* Collection: width approximately equal to one seventh that of the device with equal height. Used in the detail view to preview user photos.
+* Thumbnail: width and height equal to table cell height plus padding. Used in main table of PhotoPoints to display Item images.
 <table style="width:100%">
 <tr>
 <th>Full</th>
@@ -25,7 +25,7 @@ Images associated with PointItem objects are used throughout the application wit
 
 Full images are loaded from the web to the application's document directory, with paths recorded in CoreData. Once this is complete, ImageManager will create resized images appropriate to the specific device running the app. This is accomplished by passing in the width and height of the UIScreen in the resizing methods.
 
-Once an image has been resized, it is added to the document directory and it's path is recorded in Realm. This way, image resizing only needs to be done once.
+Once an image has been resized, it is added to the document directory and its path is recorded in CoreData. This way, image resizing only needs to be done once.
 
 ## Determination of IOS Screen Dimensions
 
