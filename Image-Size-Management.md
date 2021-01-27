@@ -21,6 +21,6 @@ Images associated with PointItem objects are used throughout the application wit
 </tr>
 </table>
 
-Full images are loaded from the web to the application's document directory, with paths recorded in Realm. Once this is complete, ImageManager will create resized images appropriate to the specific device running the app. This is accomplished by passing in the width and height of the UIScreen in the resizing methods.
+Full images are loaded from the web to the application's document directory, with paths recorded in CoreData. Once this is complete, ImageManager will create resized images appropriate to the specific device running the app. This is accomplished by passing in the width and height of the UIScreen in the resizing methods.
 
 Once an image has been resized, it is added to the document directory and it's path is recorded in Realm. This way, image resizing only needs to be done once.
