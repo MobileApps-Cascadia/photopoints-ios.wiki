@@ -2,7 +2,9 @@
 
 Welcome to the photopoints-ios wiki!
 
-**PhotoPoints** allows users to participate in an environmental initiative using their smartphone.  Users are guided to, and are encouraged to capture data for, key biotic or abiotic elements of the ecosystem. This enables researchers to monitor phenology and health of the biome.
+**PhotoPoints** allows users to participate in an environmental initiative using their smartphone.  Users are guided to, and are encouraged to capture photos of, key features of the ecosystem. This enables researchers to monitor phenology and health of the biome where PhotoPoints is deployed.
+
+The development team is grateful to be working with Friends of North Creek Forest in Bothell, WA to launch the application concept, and look forward to expanding support to additional sites in the future. 
 
 Sections and functionality of the app are organized as follows:
 
