@@ -2,7 +2,7 @@
 
 Welcome to the photopoints-ios wiki!
 
-**PhotoPoints** is an app that allows users to participate in an environmental initiative using their smartphone.  Users are guided to, and are encouraged to capture data for, key biotic or abiotic elements of the ecosystem. This enables researchers to monitor phenology and health of the biome.
+**PhotoPoints** allows users to participate in an environmental initiative using their smartphone.  Users are guided to, and are encouraged to capture data for, key biotic or abiotic elements of the ecosystem. This enables researchers to monitor phenology and health of the biome.
 
 Sections and functionality of the app are organized as follows:
 
