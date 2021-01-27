@@ -4,7 +4,7 @@
 
 The development team is grateful to be working with Friends of North Creek Forest in Bothell, WA to launch the application concept, and look forward to expanding support to additional sites in the future. 
 
-Sections and functionality of the app are organized as follows:
+## App Overview
 
 **Points**
 
