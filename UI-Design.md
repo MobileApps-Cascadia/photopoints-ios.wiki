@@ -7,9 +7,7 @@
 <li> Depth</li>
 </ul>
 
+<hr>
+
 <p><b>Color Palette</b></p>
 <i>TODO:  image of color palette(s)</i>
-
-**Style Guide:** 	
-
-[https://github.com/raywenderlich/swift-style-guide](url)
