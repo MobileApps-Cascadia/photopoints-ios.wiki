@@ -1,6 +1,4 @@
-# PhotoPoints for iOS
-
-Welcome to the photopoints-ios wiki!
+# Welcome to the photopoints-ios wiki!
 
 **PhotoPoints** allows users to participate in an environmental initiative using their smartphone.  Users are guided to, and are encouraged to capture photos of, key features of the ecosystem. This enables researchers to monitor phenology and health of the biome where PhotoPoints is deployed.
 
