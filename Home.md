@@ -8,7 +8,7 @@ Sections and functionality of the app are organized as follows:
 
 **Points**
 
-- Table of Photopoints with cells containing a thumbnail photo, common name, and additional information depending on the Item type
+- Table of PhotoPoints with cells containing a thumbnail photo, common name, and additional information depending on the Item type
 - Details page displaying additional information about, and allow users to preview photos they've taken of, that PhotoPoint
 - Gallery showing full-size versions of photos users have submitted
 
