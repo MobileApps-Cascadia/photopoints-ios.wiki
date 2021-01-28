@@ -1,6 +1,7 @@
-- Graciela takes a picture and uploads it to Friends of North Creek Forest’s database so they can keep a record of phenology.
-- Beau uses the Photo Points glossary to learn more about a certain type of flora.
-- Jesse takes a picture of a nearby creek to help monitor the water levels and bank erosion.
-- Matt takes a picture of a nearby plant to help catalogue it for the database.
-- Darius uploads a previously taken picture of a plant he found interesting.
-- Ling uploads a photo to a citizen science project and sees a photo history made of select images of the same plant taken by her.
+**Botanical Enthusiast**
+- As a botanical enthusiast new to the forest, I want to see a list of all important flora so I can identify those familiar to me.
+- As a botanical enthusiast who sees a new plant, I want to learn more about it's role in the ecosystem so I can deepen my knowledge.
+
+**Student**
+- As a student tasked with capturing all photopoints on a field trip, I want to see where all points are on a map so that I can find and submit photos of them all as quickly as possible.
+- As a student who's finished submitting photos for each item, I want to prove to my teacher that I've completed this task, so that I can relax and hang out with my friends in the time before the bus heads back to school
