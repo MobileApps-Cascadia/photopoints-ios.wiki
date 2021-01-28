@@ -20,6 +20,6 @@ The development team is grateful to be working with Friends of North Creek Fores
 
 <hr>
 
-**Style Guide** 	
+**Code Style Guide** 	
 
 [https://github.com/raywenderlich/swift-style-guide](url)
