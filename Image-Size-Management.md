@@ -1,6 +1,6 @@
 ## Size Classes
 
-For prototyping, we are not concerned with resizing images, as it doesn't appear to pose a risk to the app functioning adequately. Below is our planned approach for production.
+For prototyping, we are not concerned with resizing images. Below is our planned approach for production.
 
 Images associated with Item objects are used throughout the application with several distinct sizes:
 
