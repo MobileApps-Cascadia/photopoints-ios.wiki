@@ -3,7 +3,7 @@ The **PhotoPoints** data model is designed for extension to additional sites. Th
 ## Class Diagram
 
 
-<img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/UML%20Class%20Diagram.png">
+<img src="https://github.com/MobileApps-Cascadia/photopoints-ios/blob/develop/Documentation/coredata-model.png">
 
 ## API JSON Record Structure
 
