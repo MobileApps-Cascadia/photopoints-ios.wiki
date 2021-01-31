@@ -7,8 +7,8 @@ The development team is grateful to be working with Friends of North Creek Fores
 ## App Overview
 
 **Points**
-- Table of PhotoPoints with cells containing a thumbnail photo, common name, and additional information depending on the Item type
-- Details page displaying additional information about, and allow users to preview photos they've taken of, that PhotoPoint
+- Table of PhotoPoints with cells containing a thumbnail photo, label, and additional information depending on the Item type
+- Details page displaying additional information about, and allowing users to preview photos they've taken of, a PhotoPoint
 - Gallery showing full-size versions of photos users have submitted
 
 **Map**
