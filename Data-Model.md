@@ -11,6 +11,7 @@ The **PhotoPoints** data model is designed for extension to additional sites. Th
 
 
 ```
+[
     {
         "id": "28097",
         "label": "Pacific Willow",
@@ -41,4 +42,5 @@ The **PhotoPoints** data model is designed for extension to additional sites. Th
             }
         ]
     }
+]
 ```
